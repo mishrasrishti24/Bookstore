@@ -28,7 +28,7 @@ function Banner() {
   <input type="email" placeholder="Enter valid mail address" required />
 </label>
         </div>
-        <button className="btn btn-active btn-secondary mt-6">Secondary</button>
+        <button className="btn btn-active btn-secondary mt-6">Get Started</button>
         </div>
         <div className="w-full md:w-1/2 order-1">
         <img src={banner} className='w-85 h-85' alt="" />
